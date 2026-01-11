@@ -1,0 +1,148 @@
+:host {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+}
+
+.navbar {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 1030 !important;
+}
+
+/* Navbar is hidden on the welcome page */
+:host-context(app-welcome) {
+  display: none !important;
+}
+
+/* Alternative for the above */
+app-welcome :host {
+  display: none !important;
+}
+
+.min-vh-100 {
+  padding-top: 0 !important;
+}
+
+
+
+
+
+/* Hologram logout button */
+.btn.hologram {
+  position: relative;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: none;
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  margin-left: 1rem;
+  
+  /* The hologram effect */
+  border: 2px solid rgba(0, 255, 255, 0.5);
+  background: rgba(0, 255, 255, 0.1);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+  backdrop-filter: blur(5px);
+  border-radius: 4px;
+}
+
+
+.btn.hologram:hover {
+  background: rgba(0, 255, 255, 0.2);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn.hologram:active {
+  transform: translateY(0);
+}
+
+.btn.hologram span {
+  position: relative;
+  display: inline-block;
+  text-shadow: 0 0 8px rgba(0, 255, 255, 0.5);
+}
+
+.btn.hologram span::before,
+.btn.hologram span::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  opacity: 0;
+  filter: blur(1px);
+  transition: all 0.3s ease;
+}
+
+.btn.hologram span::before {
+  top: -2px;
+  color: #ff00ff;
+  transform: translateX(0);
+  animation: glitch 2s infinite;
+}
+
+.btn.hologram span::after {
+  bottom: -2px;
+  color: #00ffff;
+  transform: translateX(0);
+  animation: glitch 2s infinite reverse;
+}
+
+.scan-line {
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(0, 255, 255, 0.8),
+    transparent
+  );
+  top: 0;
+  animation: scan 2s linear infinite;
+  filter: blur(1px);
+}
+
+@keyframes glitch {
+  0%, 100% { transform: translateX(0); opacity: 0.3; }
+  20% { transform: translateX(-2px); opacity: 0.5; }
+  40% { transform: translateX(2px); opacity: 0.7; }
+  60% { transform: translateX(-1px); opacity: 0.5; }
+  80% { transform: translateX(1px); opacity: 0.3; }
+}
+
+@keyframes scan {
+  0% { top: -10%; }
+  100% { top: 110%; }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .btn.hologram {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    margin-left: 0.5rem;
+  }
+  
+  .navbar-nav.ms-auto {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.btn.hologram {
+  transform: scale(0.85);
+  transform-origin: center;
+}
+
+.btn.hologram:hover {
+  transform: translateY(-2px) scale(0.85);
+}

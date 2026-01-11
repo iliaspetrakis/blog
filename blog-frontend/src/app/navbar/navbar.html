@@ -1,0 +1,34 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <!-- The blog title is always shown -->
+    <a class="navbar-brand" [routerLink]="['/posts']">The Curiosities Blog</a>
+    
+    <!-- Navigation links- shown only when logged in -->
+    <div class="navbar-nav">
+      <!-- Posts link - is visible to all logged in users -->
+      @if (username) {
+        <a class="nav-link" [routerLink]="['/posts']" routerLinkActive="active">Posts</a>
+      }
+      
+      <!-- Buttons only available to admins -shown only when they are logged in   -->
+      @if (isAdmin && username) {
+        <a class="nav-link" [routerLink]="['/admin']" [queryParams]="{tab: 'posts'}" routerLinkActive="active">Manage Posts</a>
+        <a class="nav-link" [routerLink]="['/admin']" [queryParams]="{tab: 'users'}" routerLinkActive="active">Manage Users</a>
+      }
+    </div>
+    
+    <!-- Username and logout -shown only when users or admins are logged in -->
+    <div class="navbar-nav ms-auto align-items-center">
+      @if (username) {
+        <span class="nav-link text-light me-3">Welcome, {{ username }}</span>
+      }
+      
+      @if (username) {
+        <button class="btn hologram" (click)="onLogout()">
+          <span data-text="Logout">Logout</span>
+          <div class="scan-line"></div>
+        </button>
+      }
+    </div>
+  </div>
+</nav>

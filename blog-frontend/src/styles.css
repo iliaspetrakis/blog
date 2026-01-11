@@ -1,0 +1,26 @@
+
+.btn-group .btn:hover {
+  background-color: inherit !important;
+  border-color: inherit !important;
+  color: inherit !important;
+  box-shadow: none !important;
+}
+
+.btn-group .btn.btn-primary:hover {
+  background-color: #0d6efd !important;
+  border-color: #0d6efd !important;
+  color: white !important;
+}
+
+.btn-group .btn.btn-light:hover {
+  background-color: white !important;
+  border-color: #0d6efd !important;
+  color: #0d6efd !important;
+}
+
+/* Hide the navbar on the welcome page */
+app-welcome app-navbar,
+app-welcome ~ app-navbar,
+app-welcome + app-navbar {
+  display: none !important;
+}

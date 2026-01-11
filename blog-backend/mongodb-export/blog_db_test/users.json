@@ -1,0 +1,168 @@
+[{
+  "_id": {
+    "$oid": "6936a9309018ea8ef5e117c1"
+  },
+  "username": "blogmaster",
+  "password": "$2b$10$CGSmCUKvZXlHF3XC4am7AOCkDiF5u2c7JYnG7xdajRnfm0q8elIh2",
+  "isAdmin": true,
+  "roles": [
+    {
+      "$oid": "6936a92f9018ea8ef5e117bd"
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-08T10:32:16.680Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-08T10:32:16.680Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6936b4a0ffbe021eec17c169"
+  },
+  "username": "john_doe",
+  "password": "$2b$10$yvZdpYgIv1Xy7SmY3lU5U.bIa9c.fw6a029Rq9L2vNMxoGAUg3j5y",
+  "isAdmin": false,
+  "roles": [
+    {
+      "$oid": "6936a9309018ea8ef5e117bf"
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-08T11:21:04.612Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-08T11:21:04.612Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6936b5bbffbe021eec17c16e"
+  },
+  "username": "trol",
+  "password": "$2b$10$kxaH68PE3mvBctFX5R0/Aufd51U70v3bs.NPeI6UEDdLL.ixuYoEq",
+  "isAdmin": false,
+  "roles": [
+    {
+      "$oid": "6936a9309018ea8ef5e117bf"
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-08T11:25:47.097Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-08T11:25:47.097Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6936ba3cffbe021eec17c173"
+  },
+  "username": "trolhunter",
+  "password": "$2b$10$TkcdYwUCjgC.Ed4G.jCtCecxs5ym3XkrsHB1Qh7VM1210kfwTJuni",
+  "isAdmin": true,
+  "roles": [
+    {
+      "$oid": "6936a92f9018ea8ef5e117bd"
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-08T11:45:00.825Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T10:43:29.021Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "693e7be952c7771e4705bc88"
+  },
+  "username": "bruja1",
+  "password": "$2b$10$4wIYzRSbeI.WQamg4sqQbeURBmOYVikfCfEF4MjgDviAGmcxe.bb.",
+  "isAdmin": false,
+  "roles": [
+    {
+      "$oid": "6936a9309018ea8ef5e117bf"
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-14T08:57:13.680Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-14T08:57:13.680Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69413f03e855a24cf31a47c0"
+  },
+  "username": "misha",
+  "password": "$2b$10$2tDUUa8taBQKEHuoGF9cFO0.ok3rIRdupZUGLHIjkMuLB5EwpdYQy",
+  "isAdmin": false,
+  "roles": [
+    {
+      "$oid": "6936a9309018ea8ef5e117bf"
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-16T11:14:11.427Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-16T11:14:11.427Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69413fd4e855a24cf31a47e4"
+  },
+  "username": "hechicera",
+  "password": "$2b$10$CqYejvLd9PTQEAjEhjTwK.QtDMTz/i78h.OVW4Rc1zzjbpA9lawLW",
+  "isAdmin": false,
+  "roles": [
+    {
+      "$oid": "6936a9309018ea8ef5e117bf"
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-16T11:17:40.830Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-16T11:17:40.830Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69414103e855a24cf31a47fe"
+  },
+  "username": "maya",
+  "password": "$2b$10$AaDixKGWyipq2xo0zpiBae8J11w3RD.vm/NWf/1nAPN6ZLrCJOBl2",
+  "isAdmin": false,
+  "roles": [
+    {
+      "$oid": "6936a9309018ea8ef5e117bf"
+    }
+  ],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-12-16T11:22:43.653Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-16T11:22:43.653Z"
+  },
+  "__v": 0
+}]

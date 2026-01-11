@@ -1,0 +1,99 @@
+<div class="container-fluid p-0">
+  <!-- Black header with moving aurora effect -->
+  <div class="welcome-header">
+    <h1 class="aurora-title">
+      The Curiosities Blog
+    </h1>
+  </div>
+
+  <!-- Form container -->
+  <div class="bg-light-blue min-vh-100 d-flex">
+    <div class="container py-3">
+      <!-- Form with spacing -->
+      <div class="row justify-content-center mt-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="card shadow-sm" style="min-height: 350px;">
+            <div class="card-body p-4 d-flex flex-column justify-content-center">
+              <!-- Form -->
+              <form #authForm="ngForm" (ngSubmit)="onSubmit()" class="w-100">
+                <!-- Username field -->
+                <div class="mb-3">
+                  <label for="username" class="form-label fw-medium">Username</label>
+                  <input type="text" 
+                         class="form-control"
+                         id="username"
+                         name="username" 
+                         [(ngModel)]="credentials.username"
+                         required 
+                         [minlength]="isLoginMode ? 1 : 3"
+                         #usernameInput="ngModel">
+                  
+                  <!-- Validation messages -->
+                  @if (usernameInput.touched && usernameInput.invalid) {
+                    <div class="text-danger small mt-1">
+                      @if (usernameInput.errors?.['required']) {
+                        <div>Username is required</div>
+                      }
+                      @if (!isLoginMode && usernameInput.errors?.['minlength']) {
+                        <div>Username must be at least 3 characters</div>
+                      }
+                      @if (isLoginMode && usernameInput.errors?.['minlength']) {
+                        <div>Username is required</div>
+                      }
+                    </div>
+                  }
+                </div>
+
+                <!-- Password field -->
+                <div class="mb-4">
+                  <label for="password" class="form-label fw-medium">Password</label>
+                  <input type="password" 
+                         class="form-control"
+                         id="password"
+                         name="password" 
+                         [(ngModel)]="credentials.password"
+                         required 
+                         [minlength]="isLoginMode ? 1 : 6"
+                         #passwordInput="ngModel">
+                  
+                  <!-- Validation messages -->
+                  @if (passwordInput.touched && passwordInput.invalid) {
+                    <div class="text-danger small mt-1">
+                      @if (passwordInput.errors?.['required']) {
+                        <div>Password is required</div>
+                      }
+                      @if (!isLoginMode && passwordInput.errors?.['minlength']) {
+                        <div>Password must be at least 6 characters</div>
+                      }
+                      @if (isLoginMode && passwordInput.errors?.['minlength']) {
+                        <div>Password is required</div>
+                      }
+                    </div>
+                  }
+                </div>
+
+                <!-- Submit button -->
+                <button type="submit" 
+                        class="btn btn-primary w-100 py-2 mt-2"
+                        [disabled]="authForm.invalid">
+                  {{ isLoginMode ? 'Login' : 'Create Account' }}
+                </button>
+
+                <!-- Login/Register toggle -->
+                <div class="text-center mt-4 pt-3 border-top">
+                  <small class="text-muted">
+                    {{ isLoginMode ? "Don't have an account?" : "Already have an account?" }}
+                    <span class="text-primary fw-medium text-decoration-none ms-1 cursor-pointer"
+                          (click)="toggleMode()">
+                      {{ isLoginMode ? 'Register' : 'Login' }}
+                    </span>
+                  </small>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,28 @@
+[{
+  "_id": {
+    "$oid": "6936a92f9018ea8ef5e117bd"
+  },
+  "role": "admin",
+  "active": true,
+  "createdAt": {
+    "$date": "2025-12-08T10:32:15.794Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-08T10:32:15.794Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6936a9309018ea8ef5e117bf"
+  },
+  "role": "user",
+  "active": true,
+  "createdAt": {
+    "$date": "2025-12-08T10:32:16.399Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-08T10:32:16.399Z"
+  },
+  "__v": 0
+}]

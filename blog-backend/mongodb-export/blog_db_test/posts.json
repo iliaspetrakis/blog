@@ -1,0 +1,190 @@
+[{
+  "_id": {
+    "$oid": "693a74cd277c9d84539cc4af"
+  },
+  "title": "The immortal jellyfish",
+  "content": "It’s one thing to survive in harsh environments, but quite another to hit the reset button when faced with an imminent threat.Only one animal is known to have this remarkable ability: a species of jellyfish, Turritopsis dohrnii, first discovered in the 1880s in the Mediterranean Sea. ",
+  "author": {
+    "$oid": "6936a9309018ea8ef5e117c1"
+  },
+  "image": "/uploads/images/immortaljelly.jpg",
+  "video": "",
+  "createdAt": {
+    "$date": "2025-12-11T07:37:49.589Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T07:37:49.589Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693aef2bc6656a4c20680dc6"
+  },
+  "title": "The mystery of the Norway spiral",
+  "content": "Just what created the big blue spiral in the sky over Norway in the early morning hours of Dec. 9, 2009? Time traveling Borgs? Psychedelic aliens? Most likely, it was something much more terrestrial and much more boring. Many reports say it was the failed launch of a Russian rocket, probably a Bulava ICBM, a problem-plagued Russian missile that reportedly had several test launches scheduled. Although Russian officials haven't confirmed this (and in fact one official denied there was any rocket launch in the area) an anonymous Russian military source said it actually was failed launch from a submarine in the White Sea early Wednesday morning.",
+  "author": {
+    "$oid": "6936a9309018ea8ef5e117c1"
+  },
+  "image": "http://localhost:3000/uploads/images/norwayspiral.jpg",
+  "video": "",
+  "createdAt": {
+    "$date": "2025-12-11T16:19:55.045Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-13T00:56:19.553Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693bc3771dc39ebdb79e99dd"
+  },
+  "title": "The snowy owl",
+  "content": "The snowy owl (Bubo scandiacus), also known as the great white owl or Arctic owl, is one of the most distinctive bird species on the planet. While you won’t find them in all areas of the Arctic – they don’t exist in Svalbard due to the lack of lemmings – snowy owls are seen in the polar regions of Eurasia and North America and are a potential visitor during Greenland cruises. The binomial species name,“scandiacus,” is derived from Scandinavia, as this is where the bird was first discovered. The snowy owl is the official bird of Quebec, and they are a must-see for countless bird watchers and naturalists.",
+  "author": {
+    "$oid": "6936a9309018ea8ef5e117c1"
+  },
+  "image": "/uploads/images/snowyowl.jpg",
+  "video": "",
+  "createdAt": {
+    "$date": "2025-12-12T07:25:43.384Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-12T07:25:43.384Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693bc55b1dc39ebdb79e99ed"
+  },
+  "title": "The amazing lyrebird",
+  "content": "The lyrebird is one of Australia's best-known birds and is a great mimic, capable of imitating almost any sound.As well as their own calls, clicks and song, you will usually hear them mimicking loud clear sounds made by other birds and mammals, including humans.They have been heard to mimic the sounds of chainsaws, horns, alarms and even trains.They sing throughout the year, and scientists think that the mimicry helps them to vocally set out their territory and defend it from other lyrebirds.",
+  "author": {
+    "$oid": "6936a9309018ea8ef5e117c1"
+  },
+  "image": "/uploads/images/lyrebird.jpg",
+  "video": "",
+  "createdAt": {
+    "$date": "2025-12-12T07:33:47.066Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-12T07:33:47.066Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693bc7151dc39ebdb79e9a03"
+  },
+  "title": "The aery theremin",
+  "content": "The theremin is an electronic musical instrument. It was invented in 1919 by the Russian physicist Leon Theremin. Besides its unusual appearance, the theremin is also unique in that it is played without being touched.Enjoy!",
+  "author": {
+    "$oid": "6936a9309018ea8ef5e117c1"
+  },
+  "image": "/uploads/images/theremin.jpg",
+  "video": "https://www.youtube.com/embed/w5qf9O6c20o",
+  "createdAt": {
+    "$date": "2025-12-12T07:41:09.673Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T11:35:44.309Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693bd0711dc39ebdb79e9a3f"
+  },
+  "title": "The genious of Gwenifer Raymond",
+  "content": "Born in Wales, England, she was inspired by underground bands like the Pixies and Nirvana, while her deft fingerpicking style was shaped by Mississippi John Hurt, Skip James, Roscoe Holcomb, and John Fahey. Just as surprising, Raymond has a Ph. D. in astrophysics and works in video-game production.",
+  "author": {
+    "$oid": "6936a9309018ea8ef5e117c1"
+  },
+  "image": "/uploads/images/raymond.jpg",
+  "video": "https://www.youtube.com/embed/pf54fYaesoc",
+  "createdAt": {
+    "$date": "2025-12-12T08:21:05.825Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-12T08:21:05.825Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693beb9f1dc39ebdb79e9b85"
+  },
+  "title": "Strange film Pi",
+  "content": "A paranoid mathematician searches for a key number that will unlock the universal patterns found in nature. Check also the soundtrack!",
+  "author": {
+    "$oid": "6936a9309018ea8ef5e117c1"
+  },
+  "image": "/uploads/images/pi.jpg",
+  "video": "https://www.youtube.com/embed/k02KIOUU8Hw",
+  "createdAt": {
+    "$date": "2025-12-12T10:17:03.454Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-12T10:17:03.454Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693e878352c7771e4705bcb8"
+  },
+  "title": "Youngest chess player ever!",
+  "content": "Sarwagya Singh Kushwaha from India was 2.5 years old when he picked up chess. Now he plays up to five hours a day, and at just three years, seven months, and 20 days, he has become the youngest FIDE-rated player. Chess is becoming younger and younger, with children picking it up and learning the game earlier, and before they have even learned the alphabet.",
+  "author": {
+    "$oid": "6936a9309018ea8ef5e117c1"
+  },
+  "image": "/uploads/images/chess.jpg",
+  "video": "",
+  "createdAt": {
+    "$date": "2025-12-14T09:46:43.706Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-14T09:46:43.706Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69400706541d7d345abf1705"
+  },
+  "title": "The apocalyptic art of Michal Klimczak",
+  "content": "The world of Michal Klimczak is one of solitude and wonder.His work shows us science fiction's capacity to imagine new realities. Using augmented reality as an experience for his book, we can explore possible futures together and immerse ourselves in his creations.",
+  "author": {
+    "$oid": "6936ba3cffbe021eec17c173"
+  },
+  "image": "/uploads/images/art.jpg",
+  "video": "",
+  "createdAt": {
+    "$date": "2025-12-15T13:03:02.876Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T13:03:02.876Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69415c85e855a24cf31a4860"
+  },
+  "title": "The geometry of snowflakes",
+  "content": "If you look at almost any snowflake you will notice it has six main arms. This shape comes from the way water molecules connect when they freeze. A water molecule has one oxygen and two hydrogen parts that make a small triangle shape. When many of these molecules freeze together they naturally form a repeating pattern with six sides. This pattern is called hexagonal geometry but in simple words it means nature builds snowflakes like six pointed stars.Even though snowflakes follow the same rules and have the same basic six arm pattern they can still look completely different. Tiny changes in temperature moisture and movement create endless variations. There are so many possible shapes that it is nearly impossible for two snowflakes to be exactly the same. The next time it snows try catching a flake on your glove or sleeve. Look closely and you may see the tiny patterns formed by nature and math working together. Snowflakes show us that geometry is not only useful but also beautiful. Winter is full of math if you know where to look.",
+  "author": {
+    "$oid": "6936a9309018ea8ef5e117c1"
+  },
+  "image": "/uploads/images/snowflake.jpg",
+  "video": "",
+  "createdAt": {
+    "$date": "2025-12-16T13:20:05.919Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T21:59:04.327Z"
+  },
+  "__v": 0
+}]

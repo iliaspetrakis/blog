@@ -1,0 +1,196 @@
+:host {
+  position: relative;
+  display: block;
+  min-height: 100vh;
+  background: #f8fbff;
+  color: #2a2a2a;
+  overflow: hidden;
+}
+
+
+.welcome-header {
+  background-color: #000000;
+  width: 100%;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1030;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.aurora-title {
+  position: relative;
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: transparent;
+  text-align: center;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  z-index: 2;
+  
+  
+  background: linear-gradient(
+    90deg,
+    #00c2ff,
+    #33ff8c,
+    #ffc640,
+    #e54cff,
+    #00c2ff
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+  
+  animation: aurora-flow 12s linear infinite;
+  
+  
+  will-change: background-position;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+
+@keyframes aurora-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 300% 50%;
+  }
+}
+
+
+.aurora-title::after {
+  content: "The Curiosities Blog";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: transparent;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 194, 255, 0.4),
+    rgba(51, 255, 140, 0.3),
+    rgba(255, 198, 64, 0.3),
+    rgba(229, 76, 255, 0.4)
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  z-index: -1;
+  filter: blur(4px);
+  opacity: 0.5;
+}
+
+
+.card,
+.card-title,
+.form-label,
+.btn {
+  color: #000000 !important;
+  position: relative;
+  z-index: 4;
+}
+
+.form-control {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  border-color: rgba(0, 0, 0, 0.2) !important;
+  color: #000000 !important;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.row.justify-content-center {
+  margin-top: 40px !important;
+}
+
+.btn-outline-primary {
+  transition: all 0.2s ease;
+}
+
+.btn-outline-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 123, 255, 0.2);
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+  border-color: #86b7fe;
+}
+
+.bg-light-blue {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  padding-top: 76px;
+}
+
+.container.py-3 {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+}
+
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora-title {
+    animation: none;
+    background: linear-gradient(
+      90deg,
+      #00c2ff,
+      #33ff8c,
+      #ffc640,
+      #e54cff
+    );
+  }
+  
+  .aurora-title::after {
+    display: none;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .aurora-title {
+    font-size: 2rem !important;
+  }
+  
+  .welcome-header {
+    height: 70px;
+  }
+  
+  .bg-light-blue {
+    padding-top: 70px;
+  }
+}
+
+@media (max-width: 576px) {
+  .aurora-title {
+    font-size: 1.6rem !important;
+  }
+  
+  .welcome-header {
+    height: 60px;
+  }
+  
+  .bg-light-blue {
+    padding-top: 60px;
+  }
+}
